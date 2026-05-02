@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Bar Cobra</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #0a0a0a;
+    color: #fff;
+}
+
+/* HERO CON IMAGEN */
+.hero {
+    height: 100vh;
+    background: url('botellas.jpg') center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+/* TEXTO NEÓN */
+.neon-text {
+    font-size: 60px;
+    text-align: center;
+    color: #fff;
+    text-shadow:
+        0 0 5px #ff00ff,
+        0 0 10px #ff00ff,
+        0 0 20px #8e2de2,
+        0 0 40px #4a00e0;
+}
+
+/* ANIMACIÓN */
+@keyframes glow {
+    0% { text-shadow: 0 0 5px #ff00ff; }
+    50% { text-shadow: 0 0 20px #4a00e0; }
+    100% { text-shadow: 0 0 5px #ff00ff; }
+}
+
+.neon-animate {
+    animation: glow 2s infinite alternate;
+}
+
+/* NAV */
+nav {
+    background: #111;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: #fff;
+    margin: 0 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ff00ff;
+    text-shadow: 0 0 10px #ff00ff;
+}
+
+/* SECCIONES */
+section {
+    padding: 40px;
+}
+
+/* TARJETAS */
+.card {
+    background: #111;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 15px;
+    box-shadow:
+        0 0 10px rgba(255,0,255,0.4),
+        0 0 20px rgba(138,43,226,0.3);
+}
+
+/* IMÁGENES */
+.img-pro {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+/* GALERÍA */
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+}
+
+.galeria img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.galeria img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #ff00ff;
+}
+
+/* FOOTER */
+footer {
+    background: #111;
+    text-align: center;
+    padding: 20px;
+    color: #aaa;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- PORTADA -->
+<section class="hero">
+    <h1 class="neon-text neon-animate">Bar Cobra</h1>
+    <p>Donde la noche cobra vida</p>
+</section>
+
+<!-- MENÚ -->
+<nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#menu">Menú</a>
+    <a href="#eventos">Eventos</a>
+    <a href="#galeria">Galería</a>
+    <a href="#contacto">Contacto</a>
+</nav>
+
+<!-- INICIO -->
+<section id="inicio">
+    <div class="card">
+        <h2 class="neon-text" style="font-size:30px;">Sobre Nosotros</h2>
+        <ul>
+            <li>Bar Cobra es el lugar perfecto para disfrutar de una noche inolvidable.</li>
+            <li>Ambiente moderno con música en vivo.</li>
+            <li>Gran variedad de bebidas y snacks.</li>
+        </ul>
+        <img src="bares.jpg" class="img-pro" alt="Interior del bar">
+    </div>
+</section>
+
+<!-- MENÚ -->
+<section id="menu">
+    <div class="card">
+        <h2 class="neon-text" style="font-size:30px;">Nuestro Menú</h2>
+        <ul>
+            <li>🍹 Cócteles clásicos y de moda</li>
+            <li>🍺 Cervezas nacionales e internacionales</li>
+            <li>🥃 Licores premium</li>
+            <li>🍔 Snacks y botanas</li>
+        </ul>
+        <img src="copas.jpg" class="img-pro" alt="Bebidas">
+    </div>
+</section>
+
+<!-- EVENTOS -->
+<section id="eventos">
+    <div class="card">
+        <h2 class="neon-text" style="font-size:30px;">Eventos</h2>
+        <ul>
+        </ul>
+        <img src="evento.jpg" width="40%" height="350" alt="Evento" style="display:block; margin:auto;">
+    </div>
+</section>
+
+<!-- GALERÍA -->
+<section id="galeria">
+    <h2 class="neon-text" style="font-size:30px;">Galería</h2>
+    <div class="galeria">
+        <img src="bar1.jpg">
+        <img src="bar2.jpg">
+        <img src="bar3.jpg">
+        <img src="bar4.jpg">
+    </div>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto">
+    <div class="card">
+        <h2 class="neon-text" style="font-size:30px;">Contacto</h2>
+        <p>📍 Av. Principal #123</p>
+        <p>📞 55 1234 5678</p>
+        <p>📧 contacto@barcobra.com</p>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Bar Cobra | Proyecto 3ER PARCIAL</p>
+</footer>
+
+</body>
+</html>
